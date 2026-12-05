@@ -17,6 +17,7 @@ Ich antworte in der Regel innerhalb weniger Tage.
 - Die freien Zeilen können Sie selbst beschriften.
 - Mit dem Umschalter wechseln Sie zwischen **Matrix** und **Notizzettel**.
 - Das **Einsatzstichwort** steht als Überschrift im PDF.
+- Im Reiter **Lagekarte** sehen Sie Apple Karten. Mit **Zeichen** wählen Sie ein Taktisches Zeichen und tippen auf die Karte, um es zu setzen. Tippen Sie ein gesetztes Zeichen an, um es zu beschriften, zu vergrößern, an die Kartenmitte zu setzen oder zu löschen. Mit dem Finger lässt es sich verschieben.
 - Über das Export-Symbol erstellen Sie ein PDF im Format DIN A4. Es enthält die Matrix und, falls Sie etwas notiert haben, den Notizzettel mit Seitenzahlen. Das PDF können Sie teilen oder in der Dateien-App sichern.
 
 ## Häufige Fragen

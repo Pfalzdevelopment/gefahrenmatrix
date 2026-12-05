@@ -18,7 +18,7 @@ Die App enthält:
 
 ## Lagekarte und Standort
 
-Die Lagekarte nutzt Apple Karten. Dabei lädt Ihr Gerät Kartenmaterial von Apple, und Suchbegriffe der Adresssuche werden an Apple übermittelt. Hierfür gelten die Datenschutzbestimmungen von Apple. Der Entwickler dieser App erhält keine dieser Daten.
+Die Lagekarte nutzt Apple Karten. Dabei lädt Ihr Gerät Kartenmaterial von Apple, und Suchbegriffe der Adresssuche werden an Apple übermittelt. Hierfür gelten die Datenschutzbestimmungen von Apple. Das gilt auch beim PDF-Export, wenn für die Lagekarte ein Kartenbild erzeugt wird. Der Entwickler dieser App erhält keine dieser Daten.
 
 Ihren Standort verwendet die App nur, wenn Sie dies in iOS erlauben und die Standortfunktion der Karte nutzen. Der Standort wird nicht gespeichert und nicht weitergegeben. Die Berechtigung können Sie jederzeit in den iOS-Einstellungen widerrufen.
 

@@ -18,6 +18,7 @@ Die Matrix folgt dem bekannten Schema der Gefahren der Einsatzstelle (A-C-E-Sche
 - **PDF-Export im Format DIN A4:**
   - Seite 1 enthält Überschrift, Matrix und, falls vorhanden, den Beginn der Notizen.
   - Längere Notizen laufen automatisch auf weitere DIN-A4-Seiten.
+  - Die Lagekarte folgt auf einer eigenen Seite: der aktuelle Kartenausschnitt mit allen gesetzten Taktischen Zeichen und Beschriftungen. In den Einstellungen lässt sich festlegen, ob sie immer oder nur bei gesetzten Zeichen ausgegeben wird.
   - Angehängte Bilder folgen auf weiteren Seiten.
   - Jede Seite trägt die Seitenzahl („Seite X von Y“).
   - Der Notizzettel erscheint nur im PDF, wenn etwas eingetragen wurde.

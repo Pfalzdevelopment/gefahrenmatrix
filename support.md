@@ -21,7 +21,7 @@ Ich antworte in der Regel innerhalb weniger Tage.
 - Über das Zahnrad (**Einstellungen**) wählen Sie, welche Organisationen bei den Taktischen Zeichen angezeigt werden und in welcher Reihenfolge. Alle anderen finden Sie unter „Weitere“.
 - Das **Einsatzstichwort** steht als Überschrift im PDF.
 - Im Reiter **Lagekarte** sehen Sie Apple Karten. Mit **Zeichen** wählen Sie ein Taktisches Zeichen und tippen auf die Karte, um es zu setzen. Tippen Sie ein gesetztes Zeichen an, um es zu beschriften, zu vergrößern, an die Kartenmitte zu setzen oder zu löschen. Mit dem Finger lässt es sich verschieben.
-- Über das Export-Symbol erstellen Sie ein PDF im Format DIN A4. Es enthält die Matrix und, falls Sie etwas notiert haben, den Notizzettel, handschriftliche Notizen, die Lagekarte (Kartenausschnitt mit Taktischen Zeichen) und Ihre Bilder mit Seitenzahlen. Für das Kartenbild benötigt das Gerät eine Internetverbindung. In den Einstellungen können Sie festlegen, ob die Lagekarte immer oder nur bei gesetzten Zeichen im PDF erscheint. Das PDF können Sie teilen oder in der Dateien-App sichern.
+- Über das Export-Symbol erstellen Sie ein PDF im Format DIN A4. Zuerst wählen Sie, was ausgegeben werden soll: **Notizen** (Notizzettel, Handschrift und Bilder), **Lagekarte** (Kartenausschnitt mit Taktischen Zeichen) und/oder **Matrix**, auch in Kombination. Die Reihenfolge im PDF ist: Notizen, Lagekarte, Matrix. Alle Seiten tragen Seitenzahlen. Für das Kartenbild benötigt das Gerät eine Internetverbindung. Das PDF können Sie teilen oder in der Dateien-App sichern.
 
 ## Häufige Fragen
 
@@ -44,4 +44,3 @@ Die App ist ein Hilfsmittel und ersetzt nicht die Lagebeurteilung durch die Eins
 ## Datenschutz
 
 Informationen zum Datenschutz finden Sie in der [Datenschutzerklärung](datenschutz.html).
-

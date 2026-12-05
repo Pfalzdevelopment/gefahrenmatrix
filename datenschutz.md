@@ -6,7 +6,7 @@ Die App „Gefahrenmatrix“ erhebt, speichert und übermittelt **keine personen
 
 ## Welche Daten verarbeitet die App?
 
-Eingaben in der App (Markierungen in der Matrix, Beschriftungen, Einsatzstichwort, Notizen und angehängte Bilder) werden **lokal auf Ihrem Gerät** gespeichert, damit sie beim nächsten Öffnen der App wieder vorhanden sind. Diese Daten werden nicht an den Entwickler, an Server oder an Dritte übertragen.
+Eingaben in der App (Markierungen in der Matrix, Beschriftungen, Einsatzstichwort, Notizen, Handschrift und angehängte Bilder) werden **lokal auf Ihrem Gerät** gespeichert, damit sie beim nächsten Öffnen der App wieder vorhanden sind. Diese Daten werden nicht an den Entwickler, an Server oder an Dritte übertragen.
 
 Die App enthält:
 
@@ -43,6 +43,7 @@ Die App richtet sich nicht an Kinder und erhebt keine Daten von Kindern.
 ## Änderungen
 
 Sollte sich die Funktionsweise der App ändern und Daten verarbeitet werden, wird diese Erklärung entsprechend angepasst.
+
 
 ## Verantwortlicher
 
